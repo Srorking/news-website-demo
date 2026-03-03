@@ -26,3 +26,4 @@ Then open:
 - `REQUIRE_3DS_RATE=0.3`
 - `BASE_URL=http://localhost:4242`
 - `CORS_ORIGINS=http://localhost:3000`
+# news-website-demo
