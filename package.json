@@ -4,9 +4,10 @@
   "type": "module",
   "license": "MIT",
   "scripts": {
-    "dev": "vite",
-    "dev:server": "tsx server/index.ts",
-    "dev:all": "concurrently -k -n server,client -c blue,green \"pnpm dev:server\" \"pnpm dev\"",
+    "dev": "pnpm dev:client",
+    "dev:client": "vite",
+    "dev:server": "tsx server/dev.ts",
+    "dev:all": "concurrently -n client,server \"pnpm dev:client\" \"pnpm dev:server\"",
     "build": "vite build",
     "preview": "vite preview",
     "check": "tsc --noEmit",

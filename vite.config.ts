@@ -158,7 +158,11 @@ const plugins = [
   vitePluginManusDebugCollector(),
 ];
 
+const isGithubPagesBuild = process.env.GITHUB_PAGES === "true";
+const basePath = isGithubPagesBuild ? "/news-website-demo/" : "/";
+
 export default defineConfig({
+  base: basePath,
   plugins,
   resolve: {
     alias: {
@@ -179,12 +183,6 @@ export default defineConfig({
     host: true,
     proxy: {
       "/api": "http://localhost:4242",
-      "/checkout": "http://localhost:4242",
-      "/billing": "http://localhost:4242",
-      "/payment": "http://localhost:4242",
-      "/3ds": "http://localhost:4242",
-      "/confirm": "http://localhost:4242",
-      "/fail": "http://localhost:4242",
     },
     allowedHosts: [
       ".manuspre.computer",

@@ -3,7 +3,14 @@ PORT=3000
 
 # Application Settings
 VITE_APP_TITLE="The Daily Chronicle"
+VITE_BACKEND_BASE_URL=""
 
 # Analytics (Optional - leave empty if not using Umami/Plausible)
 VITE_ANALYTICS_ENDPOINT=""
 VITE_ANALYTICS_WEBSITE_ID=""
+
+# Simulation API
+CORS_ORIGINS="http://localhost:3000"
+CHECKOUT_FAILURE_RATE=0.1
+CHECKOUT_DELAY_MS=250
+REQUIRE_3DS_RATE=0.3
